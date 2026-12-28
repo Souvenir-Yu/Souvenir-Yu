@@ -6,12 +6,13 @@
 - 📫 Contact with me : xinyuhuang0209@gmail.com
 - 🔗 My homepage is [Huang's Home](https://Souvenir-Yu.github.io/My-site/) （Chinese）
   - Here are my notes of my study experiments
-  - 
+    
 ## 🔬 Research Interests
 - Computer Vision
 - 3D human pose estimation
 - 3D Reconstruction  
-- Medical image processing（haven't explored it yet, but I'm very interested）
+- Digital Human Generation
+- Text-to-speech
 
 # Github List
 - [x] Action-HSMR
